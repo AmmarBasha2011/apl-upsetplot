@@ -1,20 +1,20 @@
 {
-  "name": "upsetplot",
-  "package": "UpSetPlot",
-  "version": "1.0.0",
-  "title": "مكتبة upsetplot — مكتبة upsetplot للغة APL للغة APL",
-  "description": "مكتبة upsetplot للغة APL. كلمات عربية للغة APL تلف حزمة upsetplot.",
-  "entry": "upsetplot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "UpSetPlot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "upsetplot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-upsetplot"
+ "name": "upsetplot",
+ "package": "UpSetPlot",
+ "version": "1.0.0",
+ "title": "مكتبة upsetplot للغة APL",
+ "description": "مكتبة upsetplot للغة APL. كلمات عربية للغة APL تلف حزمة upsetplot.",
+ "entry": "upsetplot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "UpSetPlot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "upsetplot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-upsetplot"
 }
